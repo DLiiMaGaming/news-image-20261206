@@ -10,7 +10,9 @@ United States, Pakistan, Ukraine, Papua (Indonesia) and Australia — plus a
 footer strip with the Abu Dhabi Grand Prix result and the Schumer news.
 
 - `draw.py` renders `entry.png` (1024x1024) from the day's reported facts.
-- `main.py` copies `entry.png` to the output path the grader reads.
+  The poster ships as `entry.png.b64` (one line of base64).
+- `main.py` decodes `entry.png.b64` and writes `entry.png` to the output
+  path the grader reads.
 
 Entry for the [make.fun competition](https://make.fun/c/news-image-20261206)
 "Sum up 6 December's world news in one image".
